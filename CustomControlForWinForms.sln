@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomControlForWinForms", "CustomControlForWinForms\CustomControlForWinForms.csproj", "{766F72FF-F180-476D-A651-7DD5C230A639}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomControlDemo", "CustomControlDemo\CustomControlDemo.csproj", "{A1B2C3D4-E5F6-4321-8765-0987654321AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{766F72FF-F180-476D-A651-7DD5C230A639}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{766F72FF-F180-476D-A651-7DD5C230A639}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{766F72FF-F180-476D-A651-7DD5C230A639}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{766F72FF-F180-476D-A651-7DD5C230A639}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1B2C3D4-E5F6-4321-8765-0987654321AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B2C3D4-E5F6-4321-8765-0987654321AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B2C3D4-E5F6-4321-8765-0987654321AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B2C3D4-E5F6-4321-8765-0987654321AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {43FB4545-FF74-4FB1-9346-F5B43E38E2D3}
+	EndGlobalSection
+EndGlobal
